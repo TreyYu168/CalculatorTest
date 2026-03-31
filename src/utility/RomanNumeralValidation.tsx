@@ -55,7 +55,7 @@ class RomanNumeralValidation {
     }
 
     invalidSubtractive(currentDisplay: string): boolean {
-        const invalidPatterns = /VIV|IVI|XLX|LXL|CDC|DCD|CMC|XCX/;
+        const invalidPatterns = /VIV|IVI|XLX|LXL|CDC|DCD|CMC|XCX|IXI/;
         return invalidPatterns.test(currentDisplay);
     }
 
